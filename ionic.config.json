@@ -1,0 +1,7 @@
+{
+  "name": "Daily Mood",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
